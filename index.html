@@ -1525,7 +1525,13 @@
   }
   function render(list, sample){
     grid.innerHTML='';
-    if(!list.length){ filt.innerHTML=''; note.innerHTML='לפרטים על הדירות שנותרו בפרויקטים שבשיווק: <a href="tel:088623373">08-862-3373</a> או <a href="#contact">השאירו פרטים</a> ונחזור אליכם.'; return; }
+    if(!list.length){ filt.innerHTML=''; note.textContent='';
+      var lead=document.querySelector('#availability .scene-head .lead'); if(lead) lead.style.display='none';
+      grid.innerHTML='<div style="grid-column:1/-1;background:#fff;border:1px solid rgba(23,21,26,.08);border-radius:16px;padding:clamp(28px,4vw,48px);text-align:center;">'+
+        '<p style="font-size:clamp(17px,1.6vw,21px);font-weight:500;color:#17151a;">דירות בשיווק: קרן היסוד, הציונות 10 · סיטי פארק והלילך.</p>'+
+        '<p style="margin-top:10px;color:#6b675f;">השאירו פרטים ונחזור אליכם עם הדירות הזמינות, או התקשרו <a href="tel:+97288623373" style="color:#447327;font-weight:600;">08-862-3373</a>.</p>'+
+        '<a href="#contact" style="display:inline-flex;margin-top:22px;background:#17151a;color:#fff;padding:13px 28px;border-radius:100px;font-weight:600;">השאירו פרטים</a></div>';
+      return; }
     var projects=[]; list.forEach(function(u){if(projects.indexOf(u.project)===-1)projects.push(u.project);});
     filt.innerHTML=''; var current='__all';
     function paint(){
