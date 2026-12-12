@@ -356,7 +356,7 @@
   #stats .scene-head h2{color:#fff;}
   #stats .scene-head .lead{color:rgba(255,255,255,.6);}
   #stats .scene-num{color:rgba(255,255,255,.6);}
-  .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,30px);}
+  .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,30px);}
   .stat{border-top:1px solid rgba(255,255,255,.15);padding-top:24px;}
   .stat .num{font-family:var(--serif);font-weight:300;font-size:clamp(44px,6vw,86px);line-height:1;letter-spacing:-.02em;}
   .stat .num em{font-style:normal;color:var(--green-bright);}
@@ -470,7 +470,7 @@
     .feat{grid-template-columns:1fr;min-height:0;}
     .feat .feat-img{aspect-ratio:16/11;}
     .grid,.exec-grid{grid-template-columns:1fr 1fr;}
-    .stat-grid{grid-template-columns:1fr 1fr;gap:34px 20px;}
+    .stat-grid{grid-template-columns:1fr 1fr;gap:34px 20px;}.stat-grid .stat:last-child{grid-column:1/-1;}
     .logos{grid-template-columns:repeat(3,1fr);}
     .lb-card{max-height:92vh;}
     .lb-card .lb-img{aspect-ratio:4/3;}
@@ -564,7 +564,6 @@
     "דני שלי מהנדסים"
    ],
    "legalName": "דני שלי מהנדסים בע״מ",
-   "taxID": "512412073",
    "foundingDate": "1996",
    "url": "https://shellygroup.co.il/",
    "logo": "https://shellygroup.co.il/assets/logo-shelly-group.svg",
@@ -603,7 +602,6 @@
     "@type": "EducationalOccupationalCredential",
     "credentialCategory": "רישיון קבלן",
     "name": "סיווג ג׳5 — פנקס הקבלנים",
-    "identifier": "26887",
     "recognizedBy": {
      "@type": "GovernmentOrganization",
      "name": "רשם הקבלנים, משרד הבינוי והשיכון"
@@ -890,8 +888,7 @@
     <div class="stat-grid">
       <div class="stat reveal"><div class="num">30<em>+</em></div><div class="lab">שנות ניסיון · מאז 1996</div></div>
       <div class="stat reveal d1"><div class="num">1,200<em>+</em></div><div class="lab">יחידות דיור</div></div>
-      <div class="stat reveal d2"><div class="num">18</div><div class="lab">פרויקטים</div></div>
-      <div class="stat reveal d2"><div class="num">900<em>+</em></div><div class="lab">משפחות בבית חדש</div></div>
+      <div class="stat reveal d2"><div class="num">18<em>+</em></div><div class="lab">פרויקטים</div></div>
     </div>
   </section>
 
@@ -1260,25 +1257,25 @@
       image:"assets/uploads/render-independence.jpg",
       gallery:["assets/uploads/render-independence.jpg","assets/uploads/render-interior.jpg"],
       facts:[{k:"units",v:"192",l:"יח״ד חדשות"},{k:"build",v:"3",l:"מגדלי מגורים"},{k:"park",v:"מסחר",l:"קומת מסחר עירוני"}],
-      description:"פרויקט פינוי-בינוי בלב יבנה — מרכז מסחרי עירוני שמעליו שלושה מגדלי מגורים מודרניים, גינה לרווחת הדיירים וחניון תת-קרקעי רחב. 192 יחידות דיור חדשות מעל קומה מסחרית, בתמהיל מגוון של דירות 4–5–6 חד׳, פנטהאוזים ודירות גן — בנגישות נוחה לצירי תחבורה ולטיילת נחל יבנה." },
+      description:"פרויקט פינוי-בינוי בלב יבנה — מרכז מסחרי עירוני שמעליו שלושה מגדלי מגורים מודרניים, גינה לרווחת הדיירים וחניון תת-קרקעי רחב. דירות חדשות מעל קומה מסחרית, בתמהיל מגוון של 4–5–6 חד׳, פנטהאוזים ודירות גן — בנגישות נוחה לצירי תחבורה ולטיילת נחל יבנה." },
     { title:"שפירא 12-20", location:"אשקלון", cat:"renewal", sale:"בתכנון", stage:1,
       image:"assets/shapira/shapira-blvd.jpg",
       gallery:["assets/shapira/shapira-blvd.jpg","assets/shapira/shapira-towers.jpg"],
       facts:[{k:"units",v:"210",l:"יח״ד חדשות"},{k:"renew",v:"180",l:"יח״ד מתפנות"},{k:"key",v:"נוף לים",l:"מלא ומרהיב"}],
-      description:"פרויקט התחדשות עירונית בשכונת שפירא 12-20 באשקלון — 210 יחידות חדשות ומודרניות, עם נוף מלא לים. שכונה מתחדשת במרחק הליכה מהחוף — איכות חיים חדשה לדיירים הוותיקים ולמצטרפים החדשים." },
+      description:"פרויקט התחדשות עירונית בשכונת שפירא 12-20 באשקלון — דירות חדשות ומודרניות, עם נוף מלא לים. שכונה מתחדשת במרחק הליכה מהחוף — איכות חיים חדשה לדיירים הוותיקים ולמצטרפים החדשים." },
     { title:"קרן היסוד · מתחם הצעירים", location:"אשדוד", url:"projects/keren-hayesod.html", cat:"renewal", sale:"בשיווק", stage:2,
       image:"assets/proj-keren.jpg",
       facts:[{k:"renew",v:"144",l:"דירות מתחדשות"},{k:"units",v:"138",l:"דירות חדשות"},{k:"build",v:"2",l:"שלבי ביצוע"}],
-      description:"מתחם התחדשות עירונית למשפחות צעירות בלב אשדוד, בשני שלבי ביצוע — שלב א׳: 72 דירות קיימות ו-66 דירות חדשות; שלב ב׳: 72 קיימות ו-72 חדשות. דירות 3–4 חדרים ודירות גג בעיצוב מודרני ובסטנדרט בנייה גבוה, בקרבת פארק אשדוד-ים, האמפי תיאטרון וחופי העיר." },
+      description:"מתחם התחדשות עירונית למשפחות צעירות בלב אשדוד, בשני שלבי ביצוע. דירות 2.5–5 חדרים בעיצוב מודרני ובסטנדרט בנייה גבוה, בקרבת פארק אשדוד-ים, האמפי תיאטרון וחופי העיר." },
     { title:"קרן היסוד · שלב ב׳", location:"קרן היסוד 17-23, אשדוד", cat:"renewal", sale:"בתכנון", stage:1,
       image:"assets/keren-hayesod/keren-b-night.jpg",
       facts:[{k:"renew",v:"72",l:"דירות מתחדשות"},{k:"units",v:"72",l:"דירות חדשות"},{k:"key",v:"אבן",l:"חזית ירושלמית"}],
-      description:"שלב ב׳ של מתחם הצעירים באשדוד — קרן היסוד 17-23: 72 דירות קיימות מפנות את מקומן ל-72 דירות חדשות ומודרניות. בשלבי תכנון ורישוי — ההמשך הישיר להצלחת שלב א׳ שכבר בביצוע." },
+      description:"שלב ב׳ של מתחם הצעירים באשדוד — קרן היסוד 17-23: בניינים ותיקים מפנים את מקומם לדירות חדשות ומודרניות. בשלבי תכנון ורישוי — ההמשך הישיר להצלחת שלב א׳ שכבר בביצוע." },
     { title:"הציונות 10 · סיטי פארק", location:"אשדוד", url:"projects/hatzionut-10.html", cat:"sale", sale:"בשיווק", stage:2,
       image:"assets/proj-142.jpg",
       facts:[{k:"floors",v:"9",l:"קומות"},{k:"build",v:"3",l:"בנייני מגורים"},{k:"park",v:"2",l:"מפלסי חניה"}],
       description:"פרויקט 'מחיר למשתכן' ייחודי בלב אשדוד, בפריים-לוקיישן מול פארק ירוק ומרהיב — שלושה בנייני מגורים בני 9 קומות מעל שני מפלסי חניון תת-קרקעי. דירות מרווחות בתכנון ייחודי עם מפרט מפנק ומתקדם, בסטנדרט בנייה גבוה במיוחד, לזוגות צעירים ולמשפחות." },
-    { title:"הלילך", location:"יבנה", url:"projects/halilach.html", cat:"renewal", sale:"הושלם", stage:3,
+    { title:"הלילך", location:"יבנה", url:"projects/halilach.html", cat:"renewal", sale:"בשיווק", stage:2,
       image:"assets/proj-lilac.jpg",
       facts:[{k:"build",v:"6",l:"בניינים ברחוב"},{k:"renew",v:"3+3",l:"תמ״א 38 ופינוי-בינוי"},{k:"key",v:"בוטיק",l:"בנייני מגורים"}],
       description:"התחדשות של רחוב שלם בלב יבנה — שישה בניינים מודרניים שישנו את פני הרחוב והשכונה: שלושה בתמ״א 38 ושלושה בפינוי-בינוי שבמקומם יוקמו שלושה מגדלי מגורים. בנייני בוטיק בעיצוב נקי ואורבני, סביב גינה ציבורית מטופחת — שילוב מנצח של קהילה, שקט וחיים עירוניים תוססים." },
@@ -1292,7 +1289,7 @@
       facts:[{k:"build",v:"SHELLY",l:"CENTER · מרכז מסחרי"},{k:"key",v:"נמסר",l:"הושלם ופעיל"},{k:"park",v:"באר גנים",l:"הסביון 1"}],
       description:"מרכז מסחרי בלב באר גנים — הסביון 1, תחת מותג SHELLY CENTER. רחוב מסחרי מודרני עם רחבת ישיבה מוצלת, בתי קפה וחנויות. הפרויקט הושלם, נמסר ופעיל — דוגמה חיה ליכולת הביצוע העצמי של שלי גרופ, מהתכנון ועד המסירה." }
   ];
-  var FEATURED = { title:"הר אביטל", url:"projects/har-avital.html", location:"מגדל מגורים בוטיק", cat:"build", sale:"בתכנון", stage:1,
+  var FEATURED = { title:"הר אביטל", url:"projects/har-avital.html", location:"מגדל מגורים בוטיק", cat:"build", sale:"בשיווק", stage:1,
     image:"assets/har-avital/day-web.jpg",
     facts:[{k:"floors",v:"9",l:"קומות"},{k:"build",v:"בוטיק",l:"מגדל מגורים"},{k:"key",v:"בטון חשוף",l:"חזית אדריכלית"}],
     description:"פרויקט הדגל שלנו — פרויקט מגורים על קו החוף עם חזית בטון חשוף אלגנטית וסטנדרט יוצא דופן. מביאים אליכם שפה אדריכלית עכשווית, ומדגישים את ההבדל בבית." };
@@ -1486,15 +1483,7 @@
 <!-- ============ AVAILABILITY board (Base44 Unit entity, sample fallback) ============ -->
 <script>
 (function(){
-  var SAMPLE=[
-    {project:"עצמאות · פינוי-בינוי", location:"יבנה", rooms:5, status:"available", image:"assets/uploads/render-independence.jpg"},
-    {project:"עצמאות · פינוי-בינוי", location:"יבנה", rooms:4, status:"available", image:"assets/uploads/render-interior.jpg"},
-    {project:"הלילך", location:"יבנה", rooms:4, status:"available", image:"assets/proj-lilac.jpg"},
-    {project:"הלילך", location:"יבנה", rooms:5, status:"reserved", image:"assets/proj-lilac3.jpg"},
-    {project:"קרן היסוד · מתחם הצעירים", location:"אשדוד", rooms:3, status:"available", image:"assets/proj-keren.jpg"},
-    {project:"קרן היסוד · מתחם הצעירים", location:"אשדוד", rooms:4, status:"reserved", image:"assets/proj-independence3.jpg"},
-    {project:"הציונות 10 · סיטי פארק", location:"אשדוד", rooms:4, status:"available", image:"assets/proj-142.jpg"}
-  ];
+  var SAMPLE=[]; /* no invented inventory: without live data we show a contact prompt */
   var BADGE={available:["available","פנוי"],reserved:["reserved","בהמתנה"],sold:["sold","נמכר"]};
   var grid=document.getElementById('availGrid'), filt=document.getElementById('availFilter'), note=document.getElementById('availNote');
   if(!grid) return;
@@ -1536,6 +1525,13 @@
   }
   function render(list, sample){
     grid.innerHTML='';
+    if(!list.length){ filt.innerHTML=''; note.textContent='';
+      var lead=document.querySelector('#availability .scene-head .lead'); if(lead) lead.style.display='none';
+      grid.innerHTML='<div style="grid-column:1/-1;background:#fff;border:1px solid rgba(23,21,26,.08);border-radius:16px;padding:clamp(28px,4vw,48px);text-align:center;">'+
+        '<p style="font-size:clamp(17px,1.6vw,21px);font-weight:500;color:#17151a;">דירות בשיווק: קרן היסוד, הציונות 10 · סיטי פארק, הלילך והר אביטל.</p>'+
+        '<p style="margin-top:10px;color:#6b675f;">השאירו פרטים ונחזור אליכם עם הדירות הזמינות, או התקשרו <a href="tel:+97288623373" style="color:#447327;font-weight:600;">08-862-3373</a>.</p>'+
+        '<a href="#contact" style="display:inline-flex;margin-top:22px;background:#17151a;color:#fff;padding:13px 28px;border-radius:100px;font-weight:600;">השאירו פרטים</a></div>';
+      return; }
     var projects=[]; list.forEach(function(u){if(projects.indexOf(u.project)===-1)projects.push(u.project);});
     filt.innerHTML=''; var current='__all';
     function paint(){
