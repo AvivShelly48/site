@@ -1275,7 +1275,7 @@
       image:"assets/proj-142.jpg",
       facts:[{k:"floors",v:"9",l:"קומות"},{k:"build",v:"3",l:"בנייני מגורים"},{k:"park",v:"2",l:"מפלסי חניה"}],
       description:"פרויקט 'מחיר למשתכן' ייחודי בלב אשדוד, בפריים-לוקיישן מול פארק ירוק ומרהיב — שלושה בנייני מגורים בני 9 קומות מעל שני מפלסי חניון תת-קרקעי. דירות מרווחות בתכנון ייחודי עם מפרט מפנק ומתקדם, בסטנדרט בנייה גבוה במיוחד, לזוגות צעירים ולמשפחות." },
-    { title:"הלילך", location:"יבנה", url:"projects/halilach.html", cat:"renewal", sale:"הושלם", stage:3,
+    { title:"הלילך", location:"יבנה", url:"projects/halilach.html", cat:"renewal", sale:"בשיווק", stage:2,
       image:"assets/proj-lilac.jpg",
       facts:[{k:"build",v:"6",l:"בניינים ברחוב"},{k:"renew",v:"3+3",l:"תמ״א 38 ופינוי-בינוי"},{k:"key",v:"בוטיק",l:"בנייני מגורים"}],
       description:"התחדשות של רחוב שלם בלב יבנה — שישה בניינים מודרניים שישנו את פני הרחוב והשכונה: שלושה בתמ״א 38 ושלושה בפינוי-בינוי שבמקומם יוקמו שלושה מגדלי מגורים. בנייני בוטיק בעיצוב נקי ואורבני, סביב גינה ציבורית מטופחת — שילוב מנצח של קהילה, שקט וחיים עירוניים תוססים." },
@@ -1483,15 +1483,7 @@
 <!-- ============ AVAILABILITY board (Base44 Unit entity, sample fallback) ============ -->
 <script>
 (function(){
-  var SAMPLE=[
-    {project:"עצמאות · פינוי-בינוי", location:"יבנה", rooms:5, status:"available", image:"assets/uploads/render-independence.jpg"},
-    {project:"עצמאות · פינוי-בינוי", location:"יבנה", rooms:4, status:"available", image:"assets/uploads/render-interior.jpg"},
-    {project:"הלילך", location:"יבנה", rooms:4, status:"available", image:"assets/proj-lilac.jpg"},
-    {project:"הלילך", location:"יבנה", rooms:5, status:"reserved", image:"assets/proj-lilac3.jpg"},
-    {project:"קרן היסוד · מתחם הצעירים", location:"אשדוד", rooms:3, status:"available", image:"assets/proj-keren.jpg"},
-    {project:"קרן היסוד · מתחם הצעירים", location:"אשדוד", rooms:4, status:"reserved", image:"assets/proj-independence3.jpg"},
-    {project:"הציונות 10 · סיטי פארק", location:"אשדוד", rooms:4, status:"available", image:"assets/proj-142.jpg"}
-  ];
+  var SAMPLE=[]; /* no invented inventory: without live data we show a contact prompt */
   var BADGE={available:["available","פנוי"],reserved:["reserved","בהמתנה"],sold:["sold","נמכר"]};
   var grid=document.getElementById('availGrid'), filt=document.getElementById('availFilter'), note=document.getElementById('availNote');
   if(!grid) return;
@@ -1533,6 +1525,7 @@
   }
   function render(list, sample){
     grid.innerHTML='';
+    if(!list.length){ filt.innerHTML=''; note.innerHTML='לפרטים על הדירות שנותרו בפרויקטים שבשיווק: <a href="tel:088623373">08-862-3373</a> או <a href="#contact">השאירו פרטים</a> ונחזור אליכם.'; return; }
     var projects=[]; list.forEach(function(u){if(projects.indexOf(u.project)===-1)projects.push(u.project);});
     filt.innerHTML=''; var current='__all';
     function paint(){
