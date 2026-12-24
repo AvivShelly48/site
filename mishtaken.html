@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="assets/s-mark-green.png" />
-<script>window.SHELLY_BASE44_API = "https://app.base44.com/api/apps/6a2ff9d8f0f6cef4ef4c3d65/functions";</script>
+<script>window.SHELLY_LEADS_API = "https://aviv-structural-flow.base44.app/functions";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Karantina:wght@300;400;700&family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -381,7 +381,7 @@
         <input id="lf-phone" name="phone" type="tel" autocomplete="tel" required placeholder="טלפון" />
         <input id="lf-email" name="email" type="email" autocomplete="email" placeholder="דוא״ל (לקבלת אישור)" />
         <button type="submit">שריינו מקום ←</button>
-        <div class="lnote">השליחה פותחת את תוכנת המייל עם הפרטים, מוכנים לשליחה ל-Office@shellyurban.co.il</div>
+        <div class="lnote">הפרטים נשלחים ישירות לצוות שלי גרופ, ונחזור אליכם בהקדם</div>
       </form>
     </div>
   </div>
@@ -441,7 +441,7 @@
     var btn=form.querySelector('button[type="submit"]');
     var d={name:name,phone:phone,email:email,project:PROJ,source:"mishtaken"};
     function sendLead(d){
-      var api=(window.SHELLY_BASE44_API||"").replace(/\/+$/,"");
+      var api=(window.SHELLY_LEADS_API||"").replace(/\/+$/,"");
       if(api){
         return fetch(api+"/submitLead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)})
           .then(function(r){ if(!r.ok) throw new Error("http "+r.status); return true; });

@@ -20,14 +20,16 @@
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="שלי גרופ — פרויקט מגורים" />
-<script>window.SHELLY_BASE44_API = "https://app.base44.com/api/apps/6a2ff9d8f0f6cef4ef4c3d65/functions";</script>
+<script>window.SHELLY_LEADS_API = "https://aviv-structural-flow.base44.app/functions";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Karantina:wght@300;400;700&family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
 <!-- ⚙️ Base44 data source: set this to the public functions base URL to pull projects/units live.
      Leave empty to use embedded data. Example:
-     window.SHELLY_BASE44_API = "https://app.base44.com/api/apps/APP_ID/functions"; -->
+     window.SHELLY_BASE44_API = "https://aviv-structural-flow.base44.app/functions";
+     Currently off on purpose: the Base44 Project records are older than the embedded data.
+     Leads use SHELLY_LEADS_API above. app.base44.com refuses function calls (403), use the app subdomain. -->
 
 <style>
   :root{
@@ -977,7 +979,7 @@
         <label class="fl" for="lf-msg">הודעה (לא חובה)</label>
         <textarea id="lf-msg" name="message" placeholder="ספרו לנו במה נוכל לעזור…"></textarea>
         <button class="submit" type="submit" data-hot>שליחה</button>
-        <div class="note">השליחה פותחת את תוכנת המייל עם הפרטים, מוכנים לשליחה ל-Office@shellyurban.co.il</div>
+        <div class="note">הפרטים נשלחים ישירות לצוות שלי גרופ, ונחזור אליכם בהקדם</div>
       </form>
     </div>
   </section>
@@ -1462,7 +1464,7 @@
     var btn=form.querySelector('.submit');
     /* Lead delivery: 1) Base44 submitLead function · 2) Base44 SDK · 3) mailto fallback */
     function sendLead(d){
-      var api=(window.SHELLY_BASE44_API||"").replace(/\/+$/,"");
+      var api=(window.SHELLY_LEADS_API||"").replace(/\/+$/,"");
       if(api){
         return fetch(api+"/submitLead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)})
           .then(function(r){ if(!r.ok) throw new Error("http "+r.status); return true; });

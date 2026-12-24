@@ -12,7 +12,7 @@
 
 **הפעלה:** באתר, בקובץ `index.html`, מגדירים שורה אחת:
 ```html
-<script>window.SHELLY_BASE44_API = "https://app.base44.com/api/apps/<APP_ID>/functions";</script>
+<script>window.SHELLY_BASE44_API = "https://aviv-structural-flow.base44.app/functions";</script>
 ```
 (כרגע ריק → האתר משתמש בנתונים מוטמעים. ברגע שתמסרו את ה-URL, אכניס אותו והאתר יקרא חי.)
 
